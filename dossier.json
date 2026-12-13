@@ -1,0 +1,11 @@
+{
+  "competition": "u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4",
+  "title": "Steaming Garlic Rice, Crispy Pan Bottom",
+  "entry_txt": "Press steaming garlic rice into foaming salted butter for eight minutes on low till the bottom fries to a crackling golden crust—Dad still volunteers to wash the pan, a spoon already in his pocket.",
+  "chars": 197,
+  "bytes": 199,
+  "dish": "Steaming garlic rice",
+  "trick": "Press steaming garlic rice into foaming salted butter for eight minutes on low until the bottom fries to a crackling golden crust",
+  "entrypoint": "main.ts",
+  "runtime": "node22"
+}
